@@ -1,6 +1,6 @@
 # Lumen Logistics Order Lifecycle
 
-> **Draft guidance:** The rules and diagrams below are proposed starter guidance for review. They are not approved Lumen Logistics policy, legal advice, or a description of integrations already deployed.
+> **Draft guidance:** The rules and diagrams below are proposed starter guidance for review. They are not approved Lumen Logistics policy, legal advice, or a description of integrations already deployed..
 
 ## Purpose and scope
 
